@@ -50,8 +50,6 @@ with a Makefile and unit tests.
 
 ![Top languages](https://github-readme-stats-fast.vercel.app/api/top-langs?username=Saxon-account&layout=compact)
 
-![GitHub streak](https://streak-stats.demolab.com?user=Saxon-account)
-
 ## Currently
 
 - **Coursework:** CSEN 20 — Introduction to Embedded Systems and laboratory
@@ -61,4 +59,3 @@ with a Makefile and unit tests.
 
 - **LinkedIn:** [linkedin.com/in/saxon-m](https://www.linkedin.com/in/saxon-m)
 - **Portfolio:** [saxon-account.github.io/portfolio-website](https://saxon-account.github.io/portfolio-website/)
-- **Email:** saxonmeznarich@gmail.com
